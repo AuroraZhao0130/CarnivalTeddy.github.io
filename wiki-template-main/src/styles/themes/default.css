@@ -1,0 +1,46 @@
+/* Theme: default
+ * Neutral GitHub-inspired palette — dark slate background + blue accent + Inter.
+ * Used as the out-of-the-box look. Copy this file as a starting point to retheme. */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root,
+:root[data-mode='dark'] {
+  --theme-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --theme-font-display: 'Inter', system-ui, sans-serif;
+  --theme-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --theme-bg: #0d1117;
+  --theme-bg-elev: #161b22;
+  --theme-bg-elev-2: #21262d;
+  --theme-ink: #f0f6fc;
+  --theme-ink-soft: rgba(240, 246, 252, 0.72);
+  --theme-ink-muted: rgba(240, 246, 252, 0.5);
+  --theme-line: rgba(240, 246, 252, 0.1);
+  --theme-line-strong: rgba(240, 246, 252, 0.22);
+  --theme-card-subtle: rgba(240, 246, 252, 0.04);
+  --theme-card-subtle-hover: rgba(240, 246, 252, 0.08);
+
+  --theme-accent: #2f81f7;
+  --theme-accent-text: #58a6ff;
+  --theme-accent-muted: #1f6feb;
+  --theme-success: #3fb950;
+}
+
+:root[data-mode='light'] {
+  --theme-bg: #ffffff;
+  --theme-bg-elev: #f6f8fa;
+  --theme-bg-elev-2: #eaeef2;
+  --theme-ink: #0d1117;
+  --theme-ink-soft: rgba(13, 17, 23, 0.72);
+  --theme-ink-muted: rgba(13, 17, 23, 0.5);
+  --theme-line: rgba(0, 0, 0, 0.1);
+  --theme-line-strong: rgba(0, 0, 0, 0.22);
+  --theme-card-subtle: rgba(0, 0, 0, 0.03);
+  --theme-card-subtle-hover: rgba(0, 0, 0, 0.06);
+
+  --theme-accent: #0969da;
+  --theme-accent-text: #0550ae;
+  --theme-accent-muted: #1f6feb;
+  --theme-success: #1a7f37;
+}
