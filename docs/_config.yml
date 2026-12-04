@@ -1,7 +1,7 @@
-title: ai-wiki-template
-description: Static-site template for cross-linked markdown wikis. Tailwind v4, themable, knowledge graph, search.
-url: https://dsebastien.github.io
-baseurl: /ai-wiki-template
+title: Carnival Teddy
+description: A cuddly teddy bear with touchscreen games and a celebratory wave.
+url: https://aurorazhao0130.github.io
+baseurl: /CarnivalTeddy.github.io
 
 remote_theme: just-the-docs/just-the-docs
 
@@ -9,7 +9,7 @@ plugins:
     - jekyll-remote-theme
 
 aux_links:
-    GitHub: https://github.com/dsebastien/ai-wiki-template
+    GitHub: https://github.com/AuroraZhao0130/CarnivalTeddy.github.io
 
 search_enabled: true
 search:
