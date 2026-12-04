@@ -1,5 +1,5 @@
 ---
-title: Getting started
+title: Mechanical
 nav_order: 2
 ---
 
