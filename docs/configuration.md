@@ -1,5 +1,5 @@
 ---
-title: Configuration
+title: Electrical
 nav_order: 3
 ---
 
