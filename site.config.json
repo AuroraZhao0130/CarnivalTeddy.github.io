@@ -1,10 +1,10 @@
 {
-  "siteTitle": "Example Wiki",
-  "siteTagline": "A living reference, synthesized from notes and practice.",
+  "siteTitle": "Carnival Teddy",
+  "siteTagline": "A cuddly teddy bear with touchscreen games and a celebratory wave.",
   "siteUrl": "",
-  "author": "",
+  "author": "Carnival Teddy Team",
   "authorUrl": "",
-  "brandName": "",
+  "brandName": "Carnival Teddy",
   "brandUrl": "",
   "cname": "",
 
@@ -19,9 +19,9 @@
   "themeToggle": true,
   "defaultMode": "dark",
 
-  "heroEyebrow": "Living reference",
-  "heroHeadline": "Example Wiki",
+  "heroEyebrow": "Olin ENG2110 Final Project",
+  "heroHeadline": "Carnival Teddy",
 
   "featured": [],
-  "ctaHero": { "label": "Browse all articles", "href": "/browse.html" }
+  "ctaHero": { "label": "Explore Our Project", "href": "/browse.html" }
 }
