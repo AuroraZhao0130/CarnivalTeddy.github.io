@@ -5,17 +5,16 @@ nav_order: 5
 
 # Bill Of Materials
 
-Set `"theme": "<name>"` in `site.config.json` (default: `default`). The build copies the matching theme file from `src/styles/themes/` to `src/styles/active-theme.css` at build time. Tailwind then compiles everything into `public/css/style.css`.
 
 ### Built-in themes
 
-| Theme | Vibe | Default mode | Fonts |
-|---|---|---|---|
-| `default` | GitHub-inspired dark slate + blue accent | dark | Inter |
-| `paper` | Warm off-white + dark ink + serif display | light | Fraunces + Inter |
-| `terminal` | Phosphor green on black + monospace | dark | JetBrains Mono |
-| `moss` | Forest green + warm beige + amber accent | dark | Source Serif + Source Sans |
-| `stark` | Pure white/black + electric blue | light | Inter |
+| Product | Amount | Description | Data Sheet | Price |
+|---|---|---|---|---|
+| Large Arcade Button with LED - 60mm White | 1 | Interactive white button, approximately 2” diameter  | https://cdn-shop.adafruit.com/product-files/1192/60mm+arcade+button+diagram.jpg | $5.95 |
+| Large Arcade Button with LED - 60mm Blue | 1 | Interactive blue button, approximately 2” diameter  | https://cdn-shop.adafruit.com/product-files/1194/60mm+arcade+button+diagram.jpg | $5.95 |
+| Large Arcade Button with LED - 60mm Green | Interactive green button, approximately 2” diameter | 1 | https://cdn-shop.adafruit.com/product-files/1193/60mm+arcade+button+diagram.jpg | $5.95 |
+| Large Arcade Button with LED - 60mm Red | Interactive red button, approximately 2” diameter  | 1 | https://cdn-shop.adafruit.com/product-files/1190/Datasheet.jpg | $5.95 |
+| Large Arcade Button with LED - 60mm Yellow | Interactive yellow button, approximately 2” diameter  | 1 | [Inter](https://cdn-shop.adafruit.com/product-files/1191/60mm+arcade+button+diagram.jpghttps://cdn-shop.adafruit.com/product-files/1191/60mm+arcade+button+diagram.jpg) | $5.95 |
 
 Each theme defines:
 
