@@ -1,9 +1,9 @@
 ---
-title: Themes
+title: Bill of Materials
 nav_order: 5
 ---
 
-# Themes
+# Bill Of Materials
 
 Set `"theme": "<name>"` in `site.config.json` (default: `default`). The build copies the matching theme file from `src/styles/themes/` to `src/styles/active-theme.css` at build time. Tailwind then compiles everything into `public/css/style.css`.
 
